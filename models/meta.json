@@ -1,0 +1,29 @@
+{
+  "model": "EfficientNetB0 (fine-tuning, kepala attention)",
+  "class_names": [
+    "anorganik",
+    "organik"
+  ],
+  "temperature": 1.23,
+  "min_confidence": 0.7,
+  "n_train": 17766,
+  "n_val": 4442,
+  "metrics_test": {
+    "n_test": 2513,
+    "accuracy": 0.8882,
+    "roc_auc": 0.9875,
+    "recall_organik": 0.9914,
+    "recall_anorganik": 0.7581,
+    "answered": 0.885,
+    "accuracy_answered": 0.9312
+  },
+  "versions": {
+    "tensorflow": "2.22.0",
+    "keras": "3.15.1",
+    "python": "3.13.18"
+  },
+  "latency_cpu_ms": {
+    "p50": 423.9,
+    "p95": 580.2
+  }
+}

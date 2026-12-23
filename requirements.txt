@@ -1,0 +1,8 @@
+# Dependensi aplikasi demo (Streamlit). Versi TensorFlow dan Keras sama dengan saat pelatihan.
+# tensorflow-cpu dipakai (bukan tensorflow) agar instalasi lebih ringan di server gratis.
+streamlit>=1.50
+tensorflow-cpu==2.22.0
+keras==3.15.1
+numpy
+pandas
+pillow
