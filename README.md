@@ -120,6 +120,6 @@ streamlit run app.py
 
 ## Kredit
 
-- Proyek capstone tim **CC26-PRU464**, Coding Camp powered by DBS Foundation (nama repositori sebelumnya: `capstone-cc26-pru464`).
-- Dataset: *Waste Classification Data* (Sashaank Sekar, Kaggle, CC BY-SA 4.0).
+- Berawal dari proyek capstone tim **CC26-PRU464**, Coding Camp powered by DBS Foundation (Juni 2026, nama repositori sebelumnya: `capstone-cc26-pru464`).
+- Versi saat ini (Desember 2026) dikembangkan ulang secara mandiri oleh Christian Imanuel Admojo, mencakup analisis, evaluasi model, dan aplikasi demo.- Dataset: *Waste Classification Data* (Sashaank Sekar, Kaggle, CC BY-SA 4.0).
 - Library: TensorFlow, Keras, scikit-learn, Streamlit.
