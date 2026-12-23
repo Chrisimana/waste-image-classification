@@ -2,7 +2,7 @@
 
 Model deep learning yang menilai apakah sampah pada sebuah foto **organik** atau **anorganik**, menunjukkan area foto yang dipakainya, dan mengatakan "ragu" bila tidak cukup yakin.
 
-> **Demo live:** https://LINK-APP-ANDA.streamlit.app
+> **Demo live:** https://capstone-waste-image-classification.streamlit.app/
 
 ---
 
