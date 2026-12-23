@@ -62,6 +62,8 @@ with st.sidebar:
 st.title('Waste Classifier')
 st.write('Unggah foto sampah, dan model akan menilai apakah sampah tersebut **organik** atau **anorganik**, '
          'atau mengatakan bahwa ia ragu.')
+st.info('Gunakan foto **satu jenis sampah** yang terlihat jelas. Model tidak dapat mengenali foto yang bukan sampah '
+        'dan akan tetap memilih salah satu kelas.')
 tab1, tab2 = st.tabs(['Satu foto', 'Banyak foto'])
 
 # ----------------------------------------------------------------------------- tab 1
