@@ -124,3 +124,7 @@ streamlit run app.py
 - Versi saat ini (Desember 2026) dikembangkan ulang secara mandiri oleh Christian Imanuel Admojo, mencakup analisis, evaluasi model, dan aplikasi demo.
 - Dataset: *Waste Classification Data* (Sashaank Sekar, Kaggle, CC BY-SA 4.0).
 - Library: TensorFlow, Keras, scikit-learn, Streamlit.
+
+## Lisensi
+
+Kode pada repositori ini berlisensi [MIT](LICENSE.md). Model dilatih sendiri dalam proyek ini, tetapi pemakaiannya tetap mengikuti ketentuan sumber data yang digunakan.
